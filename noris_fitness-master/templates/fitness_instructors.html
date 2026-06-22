@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block title %}Фитнес-инструкторы - НОРИС Фитнес{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1 class="section-title">Фитнес-инструкторы</h1>
+    <p class="section-subtitle">Опытные тренеры групповых программ помогут вам оставаться в форме</p>
+
+    <div class="row g-4">
+        <!-- Огребова Наталья -->
+        <div class="col-md-6">
+            <div class="trainer-master-card">
+                <div class="trainer-master-header">
+                    <div class="trainer-master-avatar">
+                        <img src="{{ url_for('static', filename='images/Natalia_Ogrebova.png') }}"
+                             alt="Огребова Наталья"
+                             onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop&crop=face'">
+                    </div>
+                    <div class="trainer-master-info">
+                        <h4>Огребова Наталья</h4>
+                        <p class="specialization">тренер групповых программ</p>
+                        <div class="master-stats">
+                            <span><i class="fas fa-graduation-cap"></i> Стерлитамакский колледж</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="trainer-master-body">
+                    <div class="master-detail">
+                        <i class="fas fa-heart"></i>
+                        <span>Хобби: спорт</span>
+                    </div>
+                    <div class="master-detail">
+                        <i class="fas fa-music"></i>
+                        <span>Аэробика, степ, зумба</span>
+                    </div>
+                    <a href="/club-card" class="btn btn-noris btn-master">Записаться</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Горшкова Алена -->
+        <div class="col-md-6">
+            <div class="trainer-master-card">
+                <div class="trainer-master-header">
+                    <div class="trainer-master-avatar">
+                        <img src="{{ url_for('static', filename='images/Gorshkova_Alena.png') }}"
+                             alt="Горшкова Алена"
+                             onerror="this.src='https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=200&h=200&fit=crop&crop=face'">
+                    </div>
+                    <div class="trainer-master-info">
+                        <h4>Горшкова Алена</h4>
+                        <p class="specialization">тренер групповых программ</p>
+                        <div class="master-stats">
+                            <span><i class="fas fa-graduation-cap"></i> Профессиональный инструктор</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="trainer-master-body">
+                    <div class="master-detail">
+                        <i class="fas fa-heart"></i>
+                        <span>Специалист по функциональному тренингу</span>
+                    </div>
+                    <div class="master-detail">
+                        <i class="fas fa-music"></i>
+                        <span>Йога, пилатес, стретчинг</span>
+                    </div>
+                    <a href="/club-card" class="btn btn-noris btn-master">Записаться</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Новости - НОРИС Фитнес{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1 class="text-center mb-5" style="color: var(--noris-dark-green); font-weight: 800;">Новости</h1>
+    <div class="row">
+        <!-- Первая новость с фото news.png -->
+        <div class="col-md-8 mx-auto mb-4">
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/news.png') }}" class="card-img-top" alt="Победа Михаила Николаева" style="height: 300px; object-fit: cover;" onerror="this.src='https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&h=300&fit=crop'">
+                <div class="card-body">
+                    <h4>{{ news[0].title }}</h4>
+                    <p class="text-muted">{{ news[0].date }}</p>
+                    <p>{{ news[0].text }}</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Остальные новости -->
+        {% for item in news[1:] %}
+        <div class="col-md-8 mx-auto mb-4">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=300&fit=crop" class="card-img-top" alt="Новость" style="height: 200px; object-fit: cover;">
+                <div class="card-body">
+                    <h4>{{ item.title }}</h4>
+                    <p class="text-muted">{{ item.date }}</p>
+                    <p>{{ item.text }}</p>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

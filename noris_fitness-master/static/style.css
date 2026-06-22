@@ -1,0 +1,1029 @@
+/* ============================
+   ОСНОВНЫЕ СТИЛИ
+   ============================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+/* ============================
+   ПЕРЕМЕННЫЕ (цвета как на старом сайте)
+   ============================ */
+:root {
+    --noris-green: #2e7d32;
+    --noris-light-green: #4caf50;
+    --noris-dark-green: #1b5e20;
+    --noris-light-bg: #f1f8e9;
+    --noris-white: #ffffff;
+    --noris-gray: #f5f5f5;
+    --noris-shadow: rgba(46, 125, 50, 0.1);
+}
+
+/* ============================
+   ВЕРХНЯЯ ПАНЕЛЬ
+   ============================ */
+.top-bar {
+    background: var(--noris-green);
+    color: #fff;
+    font-size: 0.85rem;
+    padding: 8px 0;
+    border-bottom: 2px solid var(--noris-dark-green);
+}
+
+.top-bar-item {
+    display: inline-block;
+    padding: 2px 0;
+}
+
+.top-bar-item i {
+    color: #a5d6a7;
+    width: 16px;
+}
+
+.top-bar .sep {
+    color: #a5d6a7;
+    margin: 0 6px;
+    opacity: 0.5;
+}
+
+.top-bar-phone {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.top-bar-phone i {
+    color: #fff;
+}
+
+.top-bar-social {
+    display: inline-block;
+    margin-left: 12px;
+}
+
+.top-bar-social a {
+    color: #fff;
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    line-height: 28px;
+    text-align: center;
+    border-radius: 50%;
+    font-size: 0.85rem;
+    transition: all 0.3s;
+    background: rgba(255, 255, 255, 0.1);
+    margin-left: 4px;
+}
+
+.top-bar-social a:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-2px);
+    color: #fff;
+}
+
+/* Адаптив для верхней панели */
+@media (max-width: 992px) {
+    .top-bar-item {
+        display: block;
+        padding: 3px 0;
+    }
+    .top-bar .sep {
+        display: none;
+    }
+    .top-bar-social {
+        margin-left: 0;
+        margin-top: 5px;
+    }
+    .top-bar-social a {
+        width: 32px;
+        height: 32px;
+        line-height: 32px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .top-bar {
+        font-size: 0.75rem;
+        padding: 6px 0;
+    }
+    .top-bar-item {
+        padding: 2px 0;
+    }
+    .top-bar-phone {
+        font-size: 0.85rem;
+    }
+    .top-bar-social a {
+        width: 28px;
+        height: 28px;
+        line-height: 28px;
+        font-size: 0.75rem;
+    }
+}
+
+/* ============================
+   НАВИГАЦИЯ
+   ============================ */
+.navbar {
+    background: var(--noris-white);
+    border-bottom: 3px solid var(--noris-green);
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    color: var(--noris-green) !important;
+    font-size: 1.6rem;
+    letter-spacing: -0.5px;
+}
+
+.navbar-brand:hover {
+    color: var(--noris-dark-green) !important;
+}
+
+.nav-link {
+    color: #333 !important;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+    padding: 8px 16px !important;
+}
+
+.nav-link:hover {
+    color: var(--noris-green) !important;
+}
+
+.dropdown-menu {
+    background: var(--noris-white);
+    border: 1px solid #e8f5e9;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    padding: 8px 0;
+}
+
+.dropdown-item {
+    color: #333 !important;
+    padding: 8px 20px;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+}
+
+.dropdown-item:hover {
+    background: var(--noris-light-bg);
+    color: var(--noris-green) !important;
+}
+
+/* ============================
+   ГЕРОЙ-СЕКЦИЯ
+   ============================ */
+.hero-section {
+    background: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.92)),
+    url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920') center/cover;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #333;
+    border-bottom: 4px solid var(--noris-green);
+}
+
+.hero-section h1 {
+    font-weight: 800;
+    font-size: 2.8rem;
+    color: var(--noris-dark-green);
+    margin-bottom: 20px;
+}
+
+.hero-section .lead {
+    font-size: 1.2rem;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+/* ============================
+   КНОПКИ
+   ============================ */
+.btn-noris {
+    background: var(--noris-green);
+    color: #fff;
+    border: none;
+    padding: 12px 40px;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-noris:hover {
+    background: var(--noris-dark-green);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(46, 125, 50, 0.3);
+    color: #fff;
+}
+
+.btn-outline-noris {
+    border: 2px solid var(--noris-green);
+    color: var(--noris-green);
+    background: transparent;
+    padding: 10px 30px;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-outline-noris:hover {
+    background: var(--noris-green);
+    color: #fff;
+    border-color: var(--noris-green);
+}
+
+/* ============================
+   КАРТОЧКИ ПРЕИМУЩЕСТВ
+   ============================ */
+.advantage-card {
+    background: var(--noris-white);
+    border-radius: 16px;
+    padding: 30px 25px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s;
+    border: 1px solid #e8f5e9;
+    height: 100%;
+}
+
+.advantage-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 40px rgba(46, 125, 50, 0.12);
+    border-color: var(--noris-green);
+}
+
+.advantage-card .advantage-icon {
+    font-size: 2.5rem;
+    color: var(--noris-green);
+    margin-bottom: 15px;
+}
+
+.advantage-card h4 {
+    color: var(--noris-dark-green);
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.advantage-card p {
+    color: #666;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* ============================
+   СЛАЙДЕР
+   ============================ */
+.slider-slide {
+    background: linear-gradient(135deg, var(--noris-green) 0%, var(--noris-dark-green) 100%);
+    padding: 50px 40px;
+    border-radius: 16px;
+    color: #fff;
+    text-align: center;
+    min-height: 200px;
+}
+
+.slider-slide h3 {
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.slider-slide .date {
+    color: #c8e6c9;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.slider-slide p {
+    font-size: 1.1rem;
+    opacity: 0.95;
+}
+
+/* ============================
+   КАРТОЧКИ УСЛУГ (текстовые)
+   ============================ */
+.service-card {
+    background: var(--noris-white);
+    border-radius: 16px;
+    padding: 30px 28px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s;
+    border: 1px solid #e8f5e9;
+    height: 100%;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 35px rgba(46, 125, 50, 0.1);
+    border-color: var(--noris-green);
+}
+
+.service-card .service-icon {
+    font-size: 2.2rem;
+    color: var(--noris-green);
+    margin-bottom: 15px;
+}
+
+.service-card h5 {
+    color: var(--noris-dark-green);
+    font-weight: 700;
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.service-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0;
+}
+
+.service-card ul li {
+    padding: 4px 0;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.service-card ul li::before {
+    content: "✓ ";
+    color: var(--noris-green);
+    font-weight: 700;
+}
+
+/* ============================
+   КАРТОЧКИ ТРЕНЕРОВ
+   ============================ */
+.trainer-card-new {
+    background: var(--noris-white);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s;
+    border: 1px solid #e8f5e9;
+    height: 100%;
+}
+
+.trainer-card-new:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(46, 125, 50, 0.12);
+}
+
+.trainer-card-new-img {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    background: var(--noris-light-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.trainer-card-new-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.trainer-card-new-body {
+    padding: 22px 25px 25px;
+}
+
+.trainer-card-new-body h4 {
+    color: var(--noris-dark-green);
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+.trainer-card-new-body .text-muted {
+    color: #888 !important;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.trainer-info-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 3px 0;
+    font-size: 0.88rem;
+    color: #555;
+    line-height: 1.4;
+}
+
+.trainer-info-icon {
+    color: var(--noris-green);
+    min-width: 20px;
+    margin-top: 2px;
+    font-size: 0.8rem;
+}
+
+.trainer-card-new-body .btn-noris {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* ============================
+   ПРОГРАММЫ (текстовые блоки)
+   ============================ */
+.program-block {
+    background: var(--noris-white);
+    border-radius: 16px;
+    padding: 30px 35px;
+    margin-bottom: 25px;
+    border-left: 5px solid var(--noris-green);
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+    transition: all 0.3s;
+}
+
+.program-block:hover {
+    box-shadow: 0 8px 30px rgba(46, 125, 50, 0.08);
+    transform: translateX(5px);
+}
+
+.program-block h3 {
+    color: var(--noris-dark-green);
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.program-block p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.program-block ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+
+.program-block ul li {
+    padding: 4px 0 4px 25px;
+    color: #555;
+    font-size: 0.92rem;
+    position: relative;
+}
+
+.program-block ul li::before {
+    content: "▸";
+    color: var(--noris-green);
+    position: absolute;
+    left: 0;
+    font-weight: 700;
+}
+
+/* ============================
+   ФУТЕР
+   ============================ */
+footer {
+    background: var(--noris-dark-green);
+    border-top: 4px solid var(--noris-light-green);
+    padding: 50px 0 30px;
+}
+
+footer h5 {
+    color: var(--noris-light-green);
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #c8e6c9;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #c8e6c9 !important;
+    text-decoration: none;
+    transition: all 0.3s;
+    font-size: 0.9rem;
+}
+
+footer a:hover {
+    color: #fff !important;
+}
+
+footer .social-link {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    text-align: center;
+    line-height: 40px;
+    color: #fff !important;
+    transition: all 0.3s;
+    margin-right: 8px;
+}
+
+footer .social-link:hover {
+    background: var(--noris-green);
+    transform: translateY(-3px);
+}
+
+/* ============================
+   ТАБЛИЦЫ
+   ============================ */
+.table-noris {
+    border-radius: 12px;
+    overflow: hidden;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-noris thead {
+    background: var(--noris-green);
+    color: #fff;
+}
+
+.table-noris thead th {
+    padding: 14px 20px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.table-noris tbody td {
+    padding: 12px 20px;
+    border-bottom: 1px solid #e8f5e9;
+}
+
+.table-noris tbody tr:hover {
+    background: var(--noris-light-bg);
+}
+
+/* ============================
+   ВКЛАДКИ РАСПИСАНИЯ
+   ============================ */
+.nav-tabs {
+    border-bottom: none;
+}
+
+.nav-tabs .nav-link {
+    color: #333;
+    font-weight: 600;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px 8px 0 0;
+    transition: all 0.3s;
+}
+
+.nav-tabs .nav-link:hover {
+    color: var(--noris-green);
+    background: var(--noris-light-bg);
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--noris-green);
+    background: transparent;
+    border-bottom: 3px solid var(--noris-green);
+}
+
+.tab-content .list-group-item {
+    border: none;
+    border-bottom: 1px solid #f0f0f0;
+    padding: 14px 20px;
+    font-size: 0.95rem;
+}
+
+.tab-content .list-group-item:last-child {
+    border-bottom: none;
+}
+
+/* ============================
+   СЕКЦИИ
+   ============================ */
+.section-gray {
+    background: var(--noris-gray);
+}
+
+.section-green-bg {
+    background: var(--noris-light-bg);
+}
+
+.section-title {
+    color: var(--noris-dark-green);
+    font-weight: 800;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.section-subtitle {
+    color: #666;
+    text-align: center;
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+/* ============================
+   ФОРМА
+   ============================ */
+.form-card {
+    background: var(--noris-green);
+    border-radius: 16px;
+    padding: 40px;
+    color: #fff;
+}
+
+.form-card h3 {
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.form-control {
+    border-radius: 10px;
+    border: none;
+    padding: 14px 18px;
+    font-size: 0.95rem;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+/* ============================
+   ОТЗЫВЫ
+   ============================ */
+.review-card {
+    background: var(--noris-white);
+    border-radius: 16px;
+    padding: 25px 30px;
+    border: 1px solid #e8f5e9;
+    margin-bottom: 20px;
+    transition: all 0.3s;
+}
+
+.review-card:hover {
+    box-shadow: 0 5px 25px rgba(46, 125, 50, 0.08);
+}
+
+.review-card .review-name {
+    font-weight: 700;
+    color: var(--noris-dark-green);
+    font-size: 1.05rem;
+}
+
+.review-card .review-date {
+    color: #999;
+    font-size: 0.85rem;
+}
+
+.review-card .review-text {
+    color: #555;
+    margin-top: 10px;
+    line-height: 1.7;
+}
+
+/* ============================
+   АДАПТИВНОСТЬ
+   ============================ */
+@media (max-width: 992px) {
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+    .section-title {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .top-bar {
+        font-size: 0.75rem;
+        text-align: center;
+    }
+    .hero-section {
+        min-height: 350px;
+        padding: 60px 0;
+    }
+    .hero-section h1 {
+        font-size: 1.6rem;
+    }
+    .hero-section .lead {
+        font-size: 1rem;
+    }
+    .slider-slide {
+        padding: 30px 20px;
+    }
+    .slider-slide h3 {
+        font-size: 1.3rem;
+    }
+    .trainer-card-new-img {
+        height: 200px;
+    }
+    .trainer-card-new-body {
+        padding: 15px 18px;
+    }
+    .program-block {
+        padding: 20px;
+    }
+    .program-block h3 {
+        font-size: 1.2rem;
+    }
+    .form-card {
+        padding: 25px 20px;
+    }
+    .section-title {
+        font-size: 1.5rem;
+    }
+    .nav-tabs .nav-link {
+        padding: 8px 12px;
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 1.3rem;
+    }
+    .advantage-card {
+        padding: 20px 15px;
+    }
+    .service-card {
+        padding: 20px 18px;
+    }
+    .trainer-card-new-img {
+        height: 160px;
+    }
+    .program-block {
+        padding: 15px;
+    }
+    .program-block ul li {
+        font-size: 0.85rem;
+    }
+}
+/* ============================
+   НОВЫЕ КАРТОЧКИ ТРЕНЕРОВ (в стиле "мастеров")
+   ============================ */
+.trainer-master-card {
+    background: var(--noris-white);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e8f5e9;
+    height: 100%;
+    transition: all 0.3s;
+}
+
+.trainer-master-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(46, 125, 50, 0.12);
+}
+
+.trainer-master-header {
+    display: flex;
+    align-items: center;
+    padding: 20px 25px;
+    background: var(--noris-light-bg);
+    gap: 18px;
+}
+
+.trainer-master-avatar {
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--noris-green);
+}
+
+.trainer-master-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.trainer-master-info h4 {
+    color: var(--noris-dark-green);
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin: 0 0 4px 0;
+}
+
+.trainer-master-info .specialization {
+    color: #888;
+    font-size: 0.85rem;
+    margin: 0 0 8px 0;
+}
+
+.master-stats {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.master-stats span {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.master-stats span i {
+    color: var(--noris-green);
+    margin-right: 5px;
+}
+
+.trainer-master-body {
+    padding: 18px 25px 22px;
+}
+
+.master-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 4px 0;
+    font-size: 0.88rem;
+    color: #555;
+    line-height: 1.4;
+}
+
+.master-detail i {
+    color: var(--noris-green);
+    min-width: 20px;
+    margin-top: 2px;
+}
+
+.btn-master {
+    margin-top: 12px;
+    width: 100%;
+    padding: 10px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .trainer-master-header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+    .trainer-master-avatar {
+        width: 100px;
+        height: 100px;
+    }
+    .master-stats {
+        justify-content: center;
+    }
+    .trainer-master-body {
+        padding: 15px 20px;
+    }
+}
+/* Стили для социальных кнопок */
+.social-link {
+    display: inline-block;
+    width: 44px;
+    height: 44px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    text-align: center;
+    line-height: 44px;
+    color: #fff !important;
+    transition: all 0.3s;
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+
+.social-link:hover {
+    background: var(--noris-green);
+    transform: translateY(-3px);
+    color: #fff !important;
+}
+
+/* Кнопки соцсетей в контактах */
+.btn-outline-noris i {
+    color: var(--noris-green);
+}
+
+.btn-outline-noris:hover i {
+    color: #fff;
+}
+
+.top-bar .fab {
+    font-size: 1rem;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.top-bar .fab:hover {
+    opacity: 1;
+}
+/* ============================
+   КАРТОЧКИ ФИЛИАЛОВ
+   ============================ */
+.branch-card {
+    background: var(--noris-light-bg);
+    border-radius: 12px;
+    padding: 20px 15px;
+    text-align: center;
+    border: 1px solid #e8f5e9;
+    transition: all 0.3s;
+    height: 100%;
+}
+
+.branch-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(46, 125, 50, 0.1);
+    border-color: var(--noris-green);
+}
+
+.branch-icon {
+    font-size: 2rem;
+    color: var(--noris-green);
+    margin-bottom: 10px;
+}
+
+.branch-card h6 {
+    color: var(--noris-dark-green);
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+.branch-address {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+.branch-phone {
+    font-size: 0.85rem;
+    color: var(--noris-green);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.branch-link {
+    display: inline-block;
+    color: var(--noris-green);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.branch-link:hover {
+    color: var(--noris-dark-green);
+    text-decoration: underline;
+}
+
+.branch-link i {
+    margin-right: 5px;
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+    .branch-card {
+        padding: 15px;
+    }
+    .branch-icon {
+        font-size: 1.5rem;
+    }
+    .branch-card h6 {
+        font-size: 0.9rem;
+    }
+}
+/* Кнопка открытия карты */
+.btn-noris i {
+    margin-right: 8px;
+}
+
+.btn-noris:hover {
+    background: var(--noris-dark-green);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(46, 125, 50, 0.3);
+    color: #fff;
+}

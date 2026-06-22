@@ -1,0 +1,162 @@
+{% extends "base.html" %}
+
+{% block title %}Главная - НОРИС Фитнес{% endblock %}
+
+{% block content %}
+<!-- Герой-секция -->
+<section class="hero-section">
+    <div class="container">
+        <h1>Фитнес–центр НОРИС в Стерлитамаке</h1>
+        <p class="lead">Сегодня быть здоровым модно и престижно! Фитнес-центр НОРИС поможет в этом. Различные программы тренировок укрепят ваше здоровье и физическую форму, снимут напряжение и поднимут настроение!</p>
+        <a href="#advantages" class="btn btn-noris btn-lg">Узнать больше</a>
+    </div>
+</section>
+
+<!-- Преимущества -->
+<section id="advantages" class="py-5">
+    <div class="container">
+        <h2 class="section-title">Почему выбирают НОРИС</h2>
+        <div class="row g-4">
+            {% for adv in advantages %}
+            <div class="col-md-4">
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas {{ adv.icon }}"></i>
+                    </div>
+                    <h4>{{ adv.title }}</h4>
+                    <p>{{ adv.desc }}</p>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Слайдер акций -->
+<section class="py-5 section-green-bg">
+    <div class="container">
+        <h2 class="section-title">Акции и новости</h2>
+        <div id="newsSlider" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                {% for slide in slides %}
+                <div class="carousel-item {% if loop.first %}active{% endif %}">
+                    <div class="slider-slide">
+                        <h3>{{ slide.title }}</h3>
+                        <p class="date">{{ slide.date }}</p>
+                        <p class="mb-0">{{ slide.text }}</p>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#newsSlider" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#newsSlider" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Тренажерный зал и Фитнес-зал -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="service-card h-100">
+                    <div class="service-icon"><i class="fas fa-dumbbell"></i></div>
+                    <h5>Тренажерный зал</h5>
+                    <p>Стройная фигура, крепкое тело, рельефные мышцы – в фитнес-центре НОРИС Вы добьетесь желаемых целей! Профессиональные тренеры и продуктивные тренировки Вам в этом помогут.</p>
+                    <ul>
+                        <li>Персональный тренинг</li>
+                        <li>Сплит-группы</li>
+                        <li>Программы тренажерного зала</li>
+                        <li>Спортивное питание</li>
+                    </ul>
+                    <a href="/personal-training" class="btn btn-outline-noris mt-3">Подробнее</a>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="service-card h-100">
+                    <div class="service-icon"><i class="fas fa-music"></i></div>
+                    <h5>Фитнес-зал</h5>
+                    <p>Разнообразные фитнес-программы под музыку в группах дарят Вам радость общения и хорошую физическую форму. Фитнес-инструкторы подберут наиболее эффективные тренировки.</p>
+                    <ul>
+                        <li>Групповые программы</li>
+                        <li>Индивидуальные тренировки</li>
+                        <li>Йога, пилатес, стретчинг</li>
+                        <li>Зумба, аэробика</li>
+                    </ul>
+                    <a href="/group-programs" class="btn btn-outline-noris mt-3">Подробнее</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SPA и Массаж -->
+<section class="py-5 section-green-bg">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="service-card h-100">
+                    <div class="service-icon"><i class="fas fa-spa"></i></div>
+                    <h5>SPA-салон</h5>
+                    <p>Райский уголок SPA-салона фитнес-центра НОРИС восстановят силы и помогут обрести гармонию с помощью уникальных методик и процедур.</p>
+                    <ul>
+                        <li>Термальные процедуры</li>
+                        <li>SPA-программы</li>
+                        <li>Обертывания и пилинги</li>
+                        <li>Коррекция фигуры</li>
+                    </ul>
+                    <a href="/spa-programs" class="btn btn-outline-noris mt-3">Подробнее</a>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="service-card h-100">
+                    <div class="service-icon"><i class="fas fa-hands"></i></div>
+                    <h5>Массаж</h5>
+                    <p>Массаж тела – эффективное средство оздоровления человека. Массажисты фитнес-центра НОРИС предлагают различные виды массажа.</p>
+                    <ul>
+                        <li>Классический массаж</li>
+                        <li>Релакс-массаж</li>
+                        <li>Корректирующий массаж</li>
+                        <li>Экзотический массаж</li>
+                    </ul>
+                    <a href="/massage" class="btn btn-outline-noris mt-3">Подробнее</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Форма заявки -->
+<section class="py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="form-card">
+                    <h3>Записаться на пробное занятие</h3>
+                    <form id="requestForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" name="name" class="form-control" placeholder="Имя" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="tel" name="phone" class="form-control" placeholder="Номер телефона" required>
+                            </div>
+                            <div class="col-12">
+                                <textarea name="message" class="form-control" rows="3" placeholder="Сообщение"></textarea>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-light" style="color: var(--noris-green); font-weight: 700; padding: 12px 50px; border-radius: 50px;">Отправить заявку</button>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="formMessage" class="mt-3 text-center"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block title %}Групповые программы - НОРИС Фитнес{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1 class="section-title">Групповые программы</h1>
+    <p class="section-subtitle">Групповые программы – это занятия фитнесом в группах под музыку. Все групповые фитнес программы для женщин и мужчин делятся по уровню сложности и нагрузке: начальной, средней, высокий уровни.</p>
+
+    <div class="row g-4">
+        {% for program in programs %}
+        <div class="col-md-6 col-lg-4">
+            <div class="service-card text-center">
+                <div class="service-icon">
+                    {% if program.name == 'Группа Здоровья' %}
+                    <i class="fas fa-heartbeat"></i>
+                    {% elif program.name == 'Стретчинг' %}
+                    <i class="fas fa-arrows-alt-h"></i>
+                    {% elif program.name == 'Аэробика' %}
+                    <i class="fas fa-running"></i>
+                    {% elif program.name == 'Степ-интервал' %}
+                    <i class="fas fa-arrow-up"></i>
+                    {% elif program.name == 'Восточные танцы' %}
+                    <i class="fas fa-music"></i>
+                    {% elif program.name == 'Пилатес' %}
+                    <i class="fas fa-spa"></i>
+                    {% elif program.name == 'Калланетика' %}
+                    <i class="fas fa-balance-scale"></i>
+                    {% elif program.name == 'Боди-балет' %}
+                    <i class="fas fa-shoe-prints"></i>
+                    {% elif program.name == 'Йога' %}
+                    <i class="fas fa-om"></i>
+                    {% elif program.name == 'Фитбол' %}
+                    <i class="fas fa-circle"></i>
+                    {% elif program.name == 'Зумба' %}
+                    <i class="fas fa-dance"></i>
+                    {% else %}
+                    <i class="fas fa-dumbbell"></i>
+                    {% endif %}
+                </div>
+                <h5>{{ program.name }}</h5>
+                <p>{{ program.desc }}</p>
+                <p class="text-muted small"><strong>Время:</strong> {{ program.time }}</p>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

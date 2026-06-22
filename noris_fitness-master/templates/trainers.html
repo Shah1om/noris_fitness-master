@@ -1,0 +1,156 @@
+{% extends "base.html" %}
+
+{% block title %}Тренеры - НОРИС Фитнес{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1 class="section-title">Тренеры</h1>
+    <p class="section-subtitle">Профессиональные инструкторы помогут вам достичь поставленных целей</p>
+
+    <div class="row g-4">
+        <!-- Николаев Михаил Владимирович -->
+        <div class="col-md-6">
+            <div class="trainer-master-card">
+                <div class="trainer-master-header">
+                    <div class="trainer-master-avatar">
+                        <img src="{{ url_for('static', filename='images/Nikolayev_Mikhail_Vladimirovich.png') }}"
+                             alt="Николаев Михаил"
+                             onerror="this.src='https://images.unsplash.com/photo-1518459031867-a89b944bffe4?w=200&h=200&fit=crop&crop=face'">
+                    </div>
+                    <div class="trainer-master-info">
+                        <h4>Николаев Михаил Владимирович</h4>
+                        <p class="specialization">инструктор тренажерного зала</p>
+                        <div class="master-stats">
+                            <span><i class="fas fa-briefcase"></i> Опыт 8 лет</span>
+                            <span><i class="fas fa-calendar-check"></i> В НОРИСЕ 4 года</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="trainer-master-body">
+                    <div class="master-detail">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>ФГОУ ВПО «Уральский государственный университет физической культуры»</span>
+                    </div>
+                    <div class="master-detail">
+                        <i class="fas fa-trophy"></i>
+                        <span>Чемпион и многократный призер России по гиревому спорту</span>
+                    </div>
+                    <div class="master-detail">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>Персональный тренер по фитнесу, ЛФК, составление индивидуальных программ</span>
+                    </div>
+                    <a href="/club-card" class="btn btn-noris btn-master">Записаться</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ефимов Максим -->
+        <div class="col-md-6">
+            <div class="trainer-master-card">
+                <div class="trainer-master-header">
+                    <div class="trainer-master-avatar">
+                        <img src="{{ url_for('static', filename='images/Efimov_Maxim.png') }}"
+                             alt="Ефимов Максим"
+                             onerror="this.src='https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?w=200&h=200&fit=crop&crop=face'">
+                    </div>
+                    <div class="trainer-master-info">
+                        <h4>Ефимов Максим</h4>
+                        <p class="specialization">инструктор тренажерного зала</p>
+                        <div class="master-stats">
+                            <span><i class="fas fa-briefcase"></i> Опыт 4 года</span>
+                            <span><i class="fas fa-calendar-check"></i> В НОРИСЕ 3 года</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="trainer-master-body">
+                    <div class="master-detail">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>ФГ БОУ ВО «Башкирский Государственный университет»</span>
+                    </div>
+                    <div class="master-detail">
+                        <i class="fas fa-trophy"></i>
+                        <span>Чемпион и призер России по гиревому спорту</span>
+                    </div>
+                    <div class="master-detail">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>Персональный тренер по фитнесу, функциональный тренинг</span>
+                    </div>
+                    <a href="/club-card" class="btn btn-noris btn-master">Записаться</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Зайнуллин Руслан -->
+        <div class="col-md-6">
+            <div class="trainer-master-card">
+                <div class="trainer-master-header">
+                    <div class="trainer-master-avatar">
+                        <img src="{{ url_for('static', filename='images/Ruslan_Zainullin.png') }}"
+                             alt="Зайнуллин Руслан"
+                             onerror="this.src='https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=200&h=200&fit=crop&crop=face'">
+                    </div>
+                    <div class="trainer-master-info">
+                        <h4>Зайнуллин Руслан</h4>
+                        <p class="specialization">инструктор тренажерного зала</p>
+                        <div class="master-stats">
+                            <span><i class="fas fa-briefcase"></i> Опыт 4 года</span>
+                            <span><i class="fas fa-calendar-check"></i> В НОРИСЕ 3 года</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="trainer-master-body">
+                    <div class="master-detail">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>ФГ БОУ ВО «Башкирский Государственный университет»</span>
+                    </div>
+                    <div class="master-detail">
+                        <i class="fas fa-hockey-puck"></i>
+                        <span>Увлечение: хоккей (команда "Салават Юлаев")</span>
+                    </div>
+                    <div class="master-detail">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>Персональный тренер по фитнесу, функциональный тренинг</span>
+                    </div>
+                    <a href="/club-card" class="btn btn-noris btn-master">Записаться</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ирина Прищепа -->
+        <div class="col-md-6">
+            <div class="trainer-master-card">
+                <div class="trainer-master-header">
+                    <div class="trainer-master-avatar">
+                        <img src="{{ url_for('static', filename='images/Irina_Prishchepa.png') }}"
+                             alt="Ирина Прищепа"
+                             onerror="this.src='https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?w=200&h=200&fit=crop&crop=face'">
+                    </div>
+                    <div class="trainer-master-info">
+                        <h4>Ирина Прищепа</h4>
+                        <p class="specialization">инструктор тренажерного зала</p>
+                        <div class="master-stats">
+                            <span><i class="fas fa-briefcase"></i> Опыт 6 лет</span>
+                            <span><i class="fas fa-calendar-check"></i> В НОРИСЕ 4 года</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="trainer-master-body">
+                    <div class="master-detail">
+                        <i class="fas fa-female"></i>
+                        <span>Специалист по коррекции фигуры</span>
+                    </div>
+                    <div class="master-detail">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>Инструктор тренажерного зала, групповых программ</span>
+                    </div>
+                    <div class="master-detail">
+                        <i class="fas fa-file-alt"></i>
+                        <span>Составление индивидуальных программ занятий</span>
+                    </div>
+                    <a href="/club-card" class="btn btn-noris btn-master">Записаться</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

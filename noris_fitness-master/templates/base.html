@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>НОРИС Фитнес - {% block title %}{% endblock %}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<!-- Верхняя панель -->
+<div class="top-bar py-2">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-4 text-center text-lg-start">
+                    <span class="top-bar-item">
+                        <i class="fas fa-map-marker-alt me-2"></i>ул. Коммунистическая, 84
+                    </span>
+            </div>
+            <div class="col-lg-4 text-center">
+                    <span class="top-bar-item">
+                        <i class="fas fa-clock me-2"></i>пн.-пт. 10:00-22:00 <span class="sep">|</span> сб. 10:00-20:00 <span class="sep">|</span> вс. выходной
+                    </span>
+            </div>
+            <div class="col-lg-4 text-center text-lg-end">
+                    <span class="top-bar-item top-bar-phone">
+                        <i class="fas fa-phone me-2"></i>8-987-138-20-55
+                    </span>
+                <span class="top-bar-social">
+                        <a href="https://vk.com/fitnesnoris" target="_blank" title="ВКонтакте"><i class="fab fa-vk"></i></a>
+                        <a href="https://www.instagram.com/fitnesnoris/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/channel/UCGbP7Eahd-Xd79iC4ulXYCw" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Навигация -->
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="/">
+            <i class="fas fa-dumbbell me-2"></i>НОРИС
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="/">Главная</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">О нас</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/about">О нас</a></li>
+                        <li><a class="dropdown-item" href="/team">Команда</a></li>
+                        <li><a class="dropdown-item" href="/documents">Документы</a></li>
+                        <li><a class="dropdown-item" href="/vacancies">Вакансии</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Тренажерный зал</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/personal-training">Персональный тренинг</a></li>
+                        <li><a class="dropdown-item" href="/split-group">Сплит-группа</a></li>
+                        <li><a class="dropdown-item" href="/programs">Программы</a></li>
+                        <li><a class="dropdown-item" href="/sports-nutrition">Спортивное питание</a></li>
+                        <li><a class="dropdown-item" href="/trainers">Тренеры</a></li>
+                        <li><a class="dropdown-item" href="/price">Прайс</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Фитнес-зал</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/group-programs">Групповые программы</a></li>
+                        <li><a class="dropdown-item" href="/individual-programs">Индивидуальные программы</a></li>
+                        <li><a class="dropdown-item" href="/fitness-instructors">Инструкторы</a></li>
+                        <li><a class="dropdown-item" href="/fitness-programs">Программы</a></li>
+                        <li><a class="dropdown-item" href="/fitness-price">Прайс</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">СПА-салон</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/apparat-cosmetology">Косметология</a></li>
+                        <li><a class="dropdown-item" href="/thalassotherapy">Талассотерапия</a></li>
+                        <li><a class="dropdown-item" href="/thermal-procedures">Термальные процедуры</a></li>
+                        <li><a class="dropdown-item" href="/spa-programs">SPA-программы</a></li>
+                        <li><a class="dropdown-item" href="/massage">Массаж</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="/news">Новости</a></li>
+                <li class="nav-item"><a class="nav-link" href="/contacts">Контакты</a></li>
+                <li class="nav-item"><a class="nav-link" href="/reviews">Отзывы</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Контент -->
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+<!-- Футер -->
+<footer class="text-white pt-5 pb-4 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <h5><i class="fas fa-dumbbell me-2"></i>НОРИС</h5>
+                <p>Фитнес центр в Стерлитамаке</p>
+                <p><i class="fas fa-map-marker-alt me-2"></i>ул. Коммунистическая, 84</p>
+                <p><i class="fas fa-phone me-2"></i>8-987-138-20-55</p>
+                <p><i class="fas fa-envelope me-2"></i>socnoris@mail.ru</p>
+                <div class="mt-3">
+                    <a href="https://vk.com/fitnesnoris" target="_blank" class="social-link" title="ВКонтакте"><i class="fab fa-vk"></i></a>
+                    <a href="https://www.instagram.com/fitnesnoris/" target="_blank" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/channel/UCGbP7Eahd-Xd79iC4ulXYCw" target="_blank" class="social-link" title="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <h5>Разделы</h5>
+                <ul class="list-unstyled">
+                    <li><a href="/about">О нас</a></li>
+                    <li><a href="/trainers">Тренеры</a></li>
+                    <li><a href="/price">Прайс</a></li>
+                    <li><a href="/news">Новости</a></li>
+                    <li><a href="/contacts">Контакты</a></li>
+                    <li><a href="/club-card">Клубная карта</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <h5>Режим работы</h5>
+                <p><i class="fas fa-clock me-2"></i>пн.-пт. 10:00 - 22:00</p>
+                <p><i class="fas fa-clock me-2"></i>сб. 10:00 - 20:00</p>
+                <p><i class="fas fa-clock me-2"></i>вс. выходной</p>
+                <div class="mt-3">
+                    <span class="text-white-50">Мы в соцсетях:</span>
+                    <div class="mt-2">
+                        <a href="https://vk.com/fitnesnoris" target="_blank" class="text-white me-2" title="ВКонтакте"><i class="fab fa-vk fa-lg"></i></a>
+                        <a href="https://www.instagram.com/fitnesnoris/" target="_blank" class="text-white me-2" title="Instagram"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="https://www.youtube.com/channel/UCGbP7Eahd-Xd79iC4ulXYCw" target="_blank" class="text-white" title="YouTube"><i class="fab fa-youtube fa-lg"></i></a>
+                    </div>
+                </div>
+                <a href="/club-card" class="btn btn-noris mt-3">Получить клубную карту</a>
+            </div>
+        </div>
+        <hr class="bg-secondary mt-4">
+        <div class="text-center">
+            <p class="mb-0">2015-2025 © НОРИС Фитнес центр</p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
